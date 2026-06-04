@@ -103,25 +103,4 @@ while is_running:
                 break
 
 
-
-
-
-# employee1 = Employee("Pranjal Raj",101,200000)
-
-# employee2 = Employee("Elon Musk",102,20000)
-
-
-# company = Company()
-
-# # company.add_employee(employee1)
-# # company.add_employee(employee2)
-
-# # company.search_employee(101)
-# # company.search_employee(102)
-# # company.save_to_file(employee2)
-# # company.save_to_file(employee1)
-# # company.remove_employee(employee1)
-# # company.show_all_employee()
-# company.load_from_file(102)
-# company.load_from_file(105)
        
